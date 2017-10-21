@@ -9,9 +9,8 @@ Guía del profesor para la planificacion de las clases
 ## * Prácticas iniciales
 
 <hr />
-LINK interesantes
 
-  Ardublock
+  Manual Ardublock
 https://rhasl.files.wordpress.com/2014/09/ide-arduino-arddublock.pdf
 
 <hr  />
