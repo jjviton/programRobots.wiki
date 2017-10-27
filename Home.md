@@ -1,12 +1,12 @@
 
 ***
-### Guía del Profesor para las clases de Robotica II (17.18)
+## Guía del Profesor para las clases de Robotica II (17.18)
 
 Guía del profesor para la planificacion de las clases
 
 ### Ardublock
 ***
-## * Prácticas iniciales
+### Prácticas iniciales
 
 <hr />
 
