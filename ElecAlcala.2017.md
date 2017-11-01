@@ -33,6 +33,7 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 ***
 
 > Todo List
+
 > Estamos buscando eun scalextric en Wallapop para hacer practicas y pasar buenos ratos... carreras hombre versus màquina ¿?
 > Práctica de Navidad: vamos a realizar un arbol de polispam y lo iluminaremos con tira de led creando algún efecto luminoso navideña.
 
