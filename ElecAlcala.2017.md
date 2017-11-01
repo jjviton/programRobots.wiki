@@ -8,10 +8,15 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 
 ### Pequeños ( años)
 
-1. Soldadura: empezamos con unas practicas de soldadura y montamos la plaquita de biestables con diodo led.
+1. Soldadura: empezamos con unas practicas de soldadura y montamos la plaquita de biestables con diodos led.
 2. S4A: en la segunda sesión trabajamos con las primeras prácticas con Arduino y S4A. Desde el principio programamos interactuando con el mundo exterior usando sensores y actuadores de la placa I/O
 
-Con los pequeños, primero soldamos la plaquita con los leds que se iluminan de forma alternativa.
+     [Manual S4A](https://github.com/jjviton/programRobots/blob/master/Manuales/Manual_S4A.pdf)
+
+
+
+***
+
 
 ### Mayores ( años)
 
