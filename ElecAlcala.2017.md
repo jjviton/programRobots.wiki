@@ -26,7 +26,7 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 
     . Leyendo sensores analógicos, aprendemos el concepto de divisor resistivo con LDR
 
-    . Enviando datos por el puerto serie, para debugar codigo con el monitor.
+    . Enviando datos por el puerto serie, para debugar código con el monitor.
 
     . Programar alarma por corte de haz con rayo laser y LDR
 
