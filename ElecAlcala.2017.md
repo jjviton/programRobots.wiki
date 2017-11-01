@@ -16,7 +16,9 @@ Con los pequeños, primero soldamos la plaquita con los leds que se iluminan de 
 ### Mayores ( años)
 
 1. Comenzamos con Ardublock para ir familiarizamos con el lenguaje C y su sintaxis. Siempre trabajamos con la placa I/O para interactuar con el exterior:
+
     . Primeros pasos iluminando leds y leyendo pulsadores.
+
     . Leyendo sensores analógicos, aprendemos el concepto de divisor resistivo con LDR
 
 
