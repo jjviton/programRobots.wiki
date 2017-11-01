@@ -21,6 +21,10 @@ Con los pequeños, primero soldamos la plaquita con los leds que se iluminan de 
 
     . Leyendo sensores analógicos, aprendemos el concepto de divisor resistivo con LDR
 
+    . Programar alarma por corte de haz con rayo laser y LDR
+
+
+
 
 
 
