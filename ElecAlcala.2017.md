@@ -9,7 +9,7 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 ### Pequeños ( años)
 
 1. Soldadura: empezamos con unas practicas de soldadura y montamos la plaquita de biestables con diodo led.
-2. S4A: en la segunda sesión trabajamos con las primeras practicas con Arduino y S4A. Desde el principio programamos interactuando con el mundo exterior usando sensores y actuadores de la placa I/O
+2. S4A: en la segunda sesión trabajamos con las primeras prácticas con Arduino y S4A. Desde el principio programamos interactuando con el mundo exterior usando sensores y actuadores de la placa I/O
 
 Con los pequeños, primero soldamos la plaquita con los leds que se iluminan de forma alternativa.
 
@@ -23,6 +23,7 @@ Con los pequeños, primero soldamos la plaquita con los leds que se iluminan de 
 
     . Programar alarma por corte de haz con rayo laser y LDR
 
+Estamos buscando eun scalextric en Wallapop para hacer practicas y pasar buenos ratos... carreras hombre versus màquina ¿?
 
 
 
