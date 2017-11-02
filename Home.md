@@ -31,9 +31,10 @@ https://rhasl.files.wordpress.com/2014/09/ide-arduino-arddublock.pdf
 <img src="https://github.com/jjviton/programRobots/blob/master/imagenes/ardublock_03.jpg" height="422" width="522">
 
 
+
 **. Salida Analógica, etapa potencia BC547**
 
-Usamos los transistores de la placa I/O colocados en los pines 5 y 6, salidas analogicas PWM.
+Usamos los transistores de la  colocados en los pines 5 y 6, salidas analogicas PWM.
 
 <img src="https://github.com/jjviton/programRobots/blob/master/imagenes/analog_01.jpg" height="422" width="522">
 
