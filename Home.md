@@ -33,6 +33,7 @@ https://rhasl.files.wordpress.com/2014/09/ide-arduino-arddublock.pdf
 
 
 
+
 **. Salida Analógica, etapa potencia BC547**
 
 Usamos los transistores de la  colocados en los pines 5 y 6 [placa I/O](https://scratch-io.wikispaces.com/file/view/Schematic_V3.pdf/573399977/Schematic_V3.pdf), salidas analogicas PWM.
