@@ -1,7 +1,8 @@
 ***
 ## Aprendiendo ARDUBLOCK
 
-Para la instalación, necesitamos isntalar este Plugging al IDE generico de Arduino.
+Para la instalación, necesitamos instalar este plugging al IDE genérico de Arduino.
+
 [plugging](http://www.carobot.cc/how-to/ardublock/)
 
 
