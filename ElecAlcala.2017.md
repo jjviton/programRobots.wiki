@@ -2,7 +2,8 @@
 
 ## alumnos
 
-Tengo un grupo variado, una parte de pequeños y otros Mayores 
+Tengo un grupo variado, una parte de pequeños y otros más mayores.
+este es el plan director, como siempre variable en función de los que vaya demandando el grupo... [(plan)](https://github.com/jjviton/programRobots/blob/master/programacion/planGeneral_2018.pdf)
 
 ## Comenzamos
 
