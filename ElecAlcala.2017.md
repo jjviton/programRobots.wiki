@@ -13,7 +13,9 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 
      [Manual S4A](https://github.com/jjviton/programRobots/blob/master/Manuales/Manual_S4A.pdf)
 
-Practica "Empezando con s4A" [practica _ 21](https://drive.google.com/drive/u/0/folders/0B098nKmMDo9rdWo4cjZMSTlUaTA)
+Práctica "Empezando con s4A" [practica _ 21](https://drive.google.com/drive/u/0/folders/0B098nKmMDo9rdWo4cjZMSTlUaTA)
+
+Práctica "Beyond scratch" [link](https://drive.google.com/drive/u/0/folders/0B098nKmMDo9rS3Z5b2xIT2ZlRXc)
 
 
 ***
@@ -21,7 +23,7 @@ Practica "Empezando con s4A" [practica _ 21](https://drive.google.com/drive/u/0/
 
 ### Mayores ( 17-18 años)
 
-1. Comenzamos con Ardublock para ir familiarizamos con el lenguaje C y su sintaxis. Siempre trabajamos con la placa I/O para interactuar con el exterior:
+1. Comenzamos con [Ardublock](https://github.com/jjviton/programRobots/wiki/Ardublock) para ir familiarizamos con el lenguaje C y su sintaxis. Siempre trabajamos con la placa I/O para interactuar con el exterior:
 
     . Primeros pasos iluminando leds y leyendo pulsadores.
 
