@@ -1,9 +1,10 @@
 ***
-## Guía del Profesor para las clases de Robotica II (17.18)
+## Aprendiendo ARDUBLOCK
 
-Guía del profesor para la planificacion de las clases
+Para la instalación, necesitamos isntalar este Plugging al IDE generico de Arduino.
+[plugging](http://www.carobot.cc/how-to/ardublock/)
 
-### Ardublock
+
 ***
 ### Prácticas iniciales
 
