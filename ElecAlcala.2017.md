@@ -6,7 +6,7 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 
 ## Comenzamos
 
-### Pequeños ( años)
+### Pequeños ( 12-13 años)
 
 1. Soldadura: empezamos con unas practicas de soldadura y montamos la plaquita de biestables con diodos led.
 2. S4A: en la segunda sesión trabajamos con las primeras prácticas con Arduino y S4A. Desde el principio programamos interactuando con el mundo exterior usando sensores y actuadores de la placa I/O
@@ -18,7 +18,7 @@ Tengo un grupo variado, una parte de pequeños y otros Mayores
 ***
 
 
-### Mayores ( años)
+### Mayores ( 17-18 años)
 
 1. Comenzamos con Ardublock para ir familiarizamos con el lenguaje C y su sintaxis. Siempre trabajamos con la placa I/O para interactuar con el exterior:
 
